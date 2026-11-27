@@ -1,0 +1,16 @@
+id,title,artist_id,genre,year
+s1,Bohemian Rhapsody,a1,Rock,1975
+s2,Don't Stop Me Now,a1,Rock,1979
+s3,Hotel California,a2,Rock,1976
+s4,Smells Like Teen Spirit,a3,Rock,1991
+s5,Billie Jean,a4,Pop,1982
+s6,Thriller,a4,Pop,1982
+s7,Rolling in the Deep,a5,Pop,2010
+s8,Someone Like You,a5,Pop,2011
+s9,Garota de Ipanema,a6,MPB,1962
+s10,Águas de Março,a7,MPB,1972
+s11,Construção,a8,MPB,1971
+s12,Take Five,a9,Jazz,1959
+s13,So What,a10,Jazz,1959
+s14,Blue in Green,a10,Jazz,1959
+s15,Lose Yourself,a11,Hip Hop,2002
