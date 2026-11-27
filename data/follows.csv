@@ -1,0 +1,7 @@
+user_id,friend_id
+u1,u2
+u2,u6
+u3,u1
+u4,u5
+u5,u4
+u6,u2
